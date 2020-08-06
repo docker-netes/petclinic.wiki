@@ -1,4 +1,4 @@
-Steps to set up github-action with acr and k8s
+# Steps to set up github-action with acr and k8s
 
 ACR:
 
@@ -13,5 +13,5 @@ AKS:
    az ad sp create-for-rbac --name "myApp" --role contributor \
                             --scopes /subscriptions/{subscription-id}/resourceGroups/{resource-group} \
                             --sdk-auth
-   # Replace the subscription-id and resource group values
+    Replace the subscription-id and resource group values
 3. Then Json output is copied to the secret named AZURE_CREDENTIALS
