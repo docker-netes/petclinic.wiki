@@ -14,4 +14,5 @@ AKS:
                             --scopes /subscriptions/{subscription-id}/resourceGroups/{resource-group} \
                             --sdk-auth
     Replace the subscription-id and resource group values
-3. Then Json output is copied to the secret named AZURE_CREDENTIALS
+3. The output is the role assignment credentials that provide access to your App Service app. Copy this JSON object, which you can use to authenticate 
+   from GitHub with the secret named AZURE_CREDENTIALS
